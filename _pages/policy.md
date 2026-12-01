@@ -18,8 +18,7 @@ This article examines how Saudi Arabia and the UAE use investments in AI infrast
 </details>
 
 <details open style="margin-bottom: 8px;">
-{% assign sudan_report = site.static_files | where: "path", "/assets/pdf/sudan-armed-groups-2024.pdf" | first %}
-<summary><strong>{% if sudan_report %}<a href="{{ '/assets/pdf/sudan-armed-groups-2024.pdf' | relative_url }}" target="_blank" rel="noopener">“Armed Groups in Sudan’s Civil War: Local and External Dynamics”</a>{% else %}“Armed Groups in Sudan’s Civil War: Local and External Dynamics”{% endif %}</strong> <i>Middle East Foundation, September 2024</i></summary>
+<summary><strong><a href="{{ '/assets/pdf/Sudan%20Armed%20Groups%20in%20Civil%20War.pdf' | relative_url }}" target="_blank" rel="noopener">“Armed Groups in Sudan’s Civil War: Local and External Dynamics”</a></strong> <i>Middle East Foundation, September 2024</i></summary>
 <br>
 This policy report examines the role of armed groups in the Sudan civil war. It draws on interviews with Sudanese subject-matter experts and elites conducted during my research fellowship at the Middle East Foundation.
 </details>
