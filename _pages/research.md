@@ -59,9 +59,9 @@ Using computational text analysis of speeches delivered at the United Nations Se
 This paper connects leader-level belief systems to broader theories of strategic culture through operational code analysis.
 </details>
 
-### Conditionally Accepted
+### Forthcoming
 
-**“Caught in the Crossfire: Dual Coercion and Japan’s Responses in Semiconductors and 5G.”** With Eliza Gheorghe and Mürsel Doğrul. *Conditionally accepted at [Contemporary Security Policy](https://www.tandfonline.com/journals/fcsp20).* The paper examines Japan’s responses to U.S. and Chinese coercive pressure in semiconductor and 5G policy.
+**“Caught in the Crossfire: Dual Coercion and Japan’s Responses in Semiconductors and 5G.”** With Eliza Gheorghe and Mürsel Doğrul. *Forthcoming in [Contemporary Security Policy](https://www.tandfonline.com/journals/fcsp20).* The paper examines Japan’s responses to U.S. and Chinese coercive pressure in semiconductor and 5G policy.
 
 ### Research in Progress
 
