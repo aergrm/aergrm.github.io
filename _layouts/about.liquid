@@ -12,7 +12,12 @@ layout: default
           {{ site.title }}
         {% endif %}
       </h1>
-      <a class="btn btn-primary about-cv-button" style="margin: 0; flex: 0 0 auto;" href="{{ '/assets/pdf/Ahmet-Ergurum-CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
+      {% assign december_cv = site.static_files | where: 'path', '/assets/pdf/Ahmet Ergurum CV December 2026.pdf' | first %}
+      {% assign cv_path = '/assets/pdf/Ahmet-Ergurum-CV.pdf' %}
+      {% if december_cv %}
+        {% assign cv_path = december_cv.path %}
+      {% endif %}
+      <a class="btn btn-primary about-cv-button" style="margin: 0; flex: 0 0 auto;" href="{{ cv_path | relative_url | replace: ' ', '%20' }}" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
     </div>
     {% if page.subtitle %}
       <p class="desc">{{ page.subtitle }}</p>
