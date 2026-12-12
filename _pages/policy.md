@@ -12,6 +12,12 @@ My policy work focuses on international security, emerging technology, energy, a
 ### selected policy writing
 
 <details open style="margin-bottom: 8px;">
+<summary><strong><a href="https://www.cts-oxford.org/insights/civilian-chips-military-power/">“Military Power Runs on Civilian Chips”</a></strong> <i>Oxford CTS Insights, December 11, 2026</i></summary>
+<br>
+This article examines how military modernization depends on commercial semiconductor innovation and access to manufacturing capabilities abroad. It argues that defense procurement and semiconductor industrial policy should be coordinated across allied countries to sustain specialized production capabilities.
+</details>
+
+<details open style="margin-bottom: 8px;">
 <summary><strong><a href="https://www.cts-oxford.org/insights/can-money-buy-ai-autonomy/">“Can Money Buy AI Autonomy? The Gulf's Computing Ambitions”</a></strong> <i>Oxford CTS Insights, 2026</i></summary>
 <br>
 This article examines how Saudi Arabia and the UAE use investments in AI infrastructure to pursue technological autonomy. It analyzes how U.S. export controls, foreign technology partnerships, and regional security threats shape access to advanced computing and the continuity of computing services.
