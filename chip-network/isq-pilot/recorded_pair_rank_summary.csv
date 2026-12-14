@@ -1,0 +1,6 @@
+trade_group,recorded_pair_directions,complete_rank_directions,top_supplier_directions,top_three_directions,mean_restricted_import_share
+basket,42,30,2,6,0.05547000461135333
+integrated_circuits,42,30,1,6,0.05558753469349514
+semiconductor_devices,42,30,1,6,0.05034364137636242
+manufacturing_equipment,42,30,3,7,0.05796010932913961
+wafers_materials,42,30,3,6,0.07077714166108764
