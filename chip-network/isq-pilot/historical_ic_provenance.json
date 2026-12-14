@@ -1,0 +1,80 @@
+{
+  "publisher": "CEPII BACI",
+  "source": {
+    "name": "BACI",
+    "publisher": "CEPII",
+    "classification": "HS 2017",
+    "version": "BACI_HS17_V202601",
+    "archiveSha256": "16aaa22d3b000cc87744c2c28ac97ce44394c3adf315ec259451d5bb4fcae609",
+    "valueUnit": "current USD"
+  },
+  "derived_by": "Lucas Speciale, Trade Atlas",
+  "license": "Etalab Open Licence 2.0",
+  "source_repo": "Lucas-Speciale/trade-atlas",
+  "commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+  "manifest_blob": "cb277f233d51d094848f0a39d6240fc27b79021d",
+  "country_map_blob": "b2b630bfeed84581e924cd53380565a5bcb37d9f",
+  "master_blob": "22317b8683967fefd12b4ce4002a2d1dcbe5d753",
+  "files": [
+    {
+      "path": "public/data/trade/hs4/years/2020/85.json",
+      "blob_sha": "eba35d55790e6f48cd458db910d62b797f623789",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/hs4/years/2020/85.json"
+    },
+    {
+      "path": "public/data/trade/routes/2020/85.json",
+      "blob_sha": "f7fa735bc2d1d2ca89bf28a74f9d1ba66c3c4c94",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/routes/2020/85.json"
+    },
+    {
+      "path": "public/data/trade/hs4/years/2021/85.json",
+      "blob_sha": "9dee4147ec8c79c1640720cdf5cb98f1fc0556a1",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/hs4/years/2021/85.json"
+    },
+    {
+      "path": "public/data/trade/routes/2021/85.json",
+      "blob_sha": "1ef5935a171666902fed9e45715834c76e0e4ce9",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/routes/2021/85.json"
+    },
+    {
+      "path": "public/data/trade/hs4/years/2022/85.json",
+      "blob_sha": "9612124124a9176b06b2fbd153632e956b4a8654",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/hs4/years/2022/85.json"
+    },
+    {
+      "path": "public/data/trade/routes/2022/85.json",
+      "blob_sha": "3ef0729473fbce143981e82fe4ab0230596c088f",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/routes/2022/85.json"
+    },
+    {
+      "path": "public/data/trade/hs4/years/2023/85.json",
+      "blob_sha": "7b63ff31f2c8b50471773c58a04c6511b5f3ad6a",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/hs4/years/2023/85.json"
+    },
+    {
+      "path": "public/data/trade/routes/2023/85.json",
+      "blob_sha": "33c65e229a1a127a5c1edda8ac4ffafae62a0193",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/routes/2023/85.json"
+    },
+    {
+      "path": "public/data/trade/hs4/years/2024/85.json",
+      "blob_sha": "56e823b6ebe92c845ef64046751925065bf314c0",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/hs4/years/2024/85.json"
+    },
+    {
+      "path": "public/data/trade/routes/2024/85.json",
+      "blob_sha": "b70025bf2e55a6b3cb083dac863c4d314d6a7e0d",
+      "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+      "url": "https://github.com/Lucas-Speciale/trade-atlas/blob/d63f2c7ba9e3639d9904da7f490bc69e96468188/public/data/trade/routes/2024/85.json"
+    }
+  ]
+}
