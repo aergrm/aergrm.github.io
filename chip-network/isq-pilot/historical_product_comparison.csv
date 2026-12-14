@@ -1,0 +1,15 @@
+comparison,hs4,directions,unique_agreements,listed,largest_listed,top_three,listed_share
+all_available,8542,100,81,58,9,21,0.58
+provision_reviewed,8542,44,35,25,2,10,0.5681818181818182
+documented_capacity_intent,8542,14,11,9,1,4,0.6428571428571429
+documented_facility_or_chip_access,8542,4,4,2,0,2,0.5
+all_available,8486,90,75,52,5,20,0.5777777777777777
+provision_reviewed,8486,33,30,20,3,8,0.6060606060606061
+documented_capacity_intent,8486,13,11,5,1,2,0.38461538461538464
+documented_facility_or_chip_access,8486,5,5,4,0,2,0.8
+corresponding_master_tag,8486,8,8,4,1,3,0.5
+all_available,3818,117,87,56,9,24,0.47863247863247865
+provision_reviewed,3818,44,34,21,3,10,0.4772727272727273
+documented_capacity_intent,3818,14,11,4,0,1,0.2857142857142857
+documented_facility_or_chip_access,3818,8,5,7,0,5,0.875
+corresponding_master_tag,3818,14,11,10,2,5,0.7142857142857143
