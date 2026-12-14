@@ -1,0 +1,29 @@
+# Release 4.4 second research pass, 2026-12-13
+
+## Baseline and scope
+The 93-row draft and 81-row public master are preserved. Nine additional arrangements are appended to the second draft, which uses the original 20 columns. Scope remains government and institutional semiconductor arrangements, including public research organizations and industry associations. Corporate-only transactions, routine meetings, and later activities under existing instruments are not counted as separate agreements. Dates of announcements are explicitly identified in implementation notes when exact signature date is unknown.
+
+## Added observations
+- cze-kor-semiconductor-moc-2025: Czech Ministry of Industry and Trade explicitly confirms ministerial signature on 2025-02-17 and enumerates cooperation fields. Signed, government.
+- cze-twn-industrial-development-mou-2024: Czech AFI announcement and Taiwan treaty register confirm 2024-12-19 signing. Broader industrial agreement with explicit semiconductor coverage. Treaty register lists two dates; retain first signing date as reported by AFI. Obtain complete instrument in next source pass.
+- ltu-twn-itri-teltonika-2023: Lithuanian MFA announcement on 2023-01-18 confirms contract for semiconductor technology transfer. Institutional/industry agreement. Exact signature date not established; announcement date retained.
+- jpn-deu-semiconductor-ecosystem-jdoi-2026: Japan MFA official summit document list, item 1, inspected visually; 2026-10-28 summit. Signed/exchanged declaration. Full text not located, so stage is only semiconductors; no inferred obligations. Distinct from institutional Fraunhofer MoU.
+- jpn-deu-fraunhofer-kumamoto-yamagata-2026: JETRO account published 2026-12-01 confirms earlier MoU; university release gives signing date 2026-09-15. Institutional applied-research agreement, not a December event.
+- asean-semiconductor-associations-mou-2025: SEIPI (signatory) confirms multilateral MoU at 2025-07-24 summit; Silicon Craft indexed statement names MSIA, SSIA, SEIPI, THSIA and VEIA. Full second page inaccessible; confirm signatory roster against another participant source before release. One observation, not ten dyads. Map pairs restricted to three existing anchor pairs.
+- ind-sgp-nielit-spi-semiconductor-training-2026: India PIB 2026-09-18 lists this distinct institutional training MoU. Exact signing date and implementation remain unconfirmed; announced, and investigate relationship with existing bilateral ecosystem partnership.
+- usa-ken-itsi-2024: presidential joint statement, 2024-05-23, announces ITSI partnership intent; Commerce country guide confirms designation. Do not attribute separate USTDA feasibility grant to ITSI.
+- tur-qat-tubitak-hbku-chip-facility-2023: TÜBİTAK 2023-04-26 describes joint facility and USD 30m planned equipment provision. Retain April announcement date; later BTK report indexes December 4 strategic agreement for same facility, not counted as new. Confirm chronology and operational status. No claim of completed fab.
+
+## Earlier draft review
+State Department archive search indexes confirm five bilateral announcement dates for Costa Rica, Panama, Indonesia, Philippines, Mexico; direct archive retrieval still failed. Archive URL: https://2021-2025.state.gov/the-u-s-department-of-state-international-technology-security-and-innovation-fund/ . Preserve previous provisional labels. Taiwan MOFA 2026-10-14 confirms launch announcement for GaN project, while Chinese version states memorandum will be signed; retain announced status and assess link to 2022 working group. https://www.mofa.gov.tw/News_Content.aspx?n=96&s=123240&sms=74
+
+## Pending or excluded
+- Slovakia–Taiwan ITRI–IEE SAS: June 28 2023 institutional announcement confirms MoU and license agreement concluded during commission visit earlier in June. September 28 agreement reported separately; October 16 2025 third agreement described as continuation. Establish dates, exact instrument boundaries and whether same umbrella project before adding. https://www.sav.sk/?doc=services-news&lang=en&news_no=11291&source_no=20 ; https://elu.sav.sk/en/continuation-of-successful-cooperation-with-taiwans-itri/
+- Japan–U.S. October 2026 manufacturing project is under existing Strategic Investment Initiative; do not add project as new framework yet. https://www.mofa.go.jp/press/release/pressite_000001_02741.html
+- China–Malaysia April 2025 statement expresses interest in exploring possible semiconductor cooperation; insufficient evidence of distinct instrument at present. https://www.fmprc.gov.cn/eng/zy/gb/202504/t20250417_11595814.html
+- Korea–Japan December 10 2026 investment forum: no new instrument established by official account. https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020381&insttCode=A260129&type=N
+- FPT–SBI, Tata–Sumitomo, Tata–Sojitz–NRS, Deca–Nikon: corporate-only instruments; reserve for separately defined firm layer.
+- India–US September 9 2024 ITSI and OECD Semiconductor Informal Exchange Network, IDB Western Hemisphere initiative, Saudi public-agency agreements, Malaysia–Arm: prioritize next instrument-level scope and overlap review.
+
+## Structural checks and publication status
+102 observations, 20 columns, 102 unique IDs, 54 semiconductor-specific and 48 broader-framework, 34 with U.S. participation and 68 without. Year counts 2021: 4; 2022: 8; 2023: 25; 2024: 14; 2025: 25; 2026: 26. Targeted search only. Map anchor and identifier harmonization outstanding; no published site change. New rows are staged for review, not all independently verified to signature-level precision. No December core instrument added.
