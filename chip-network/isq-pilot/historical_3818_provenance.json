@@ -1,0 +1,50 @@
+{
+  "source": "CEPII BACI HS17 V202601",
+  "derived_by": "Lucas Speciale, Trade Atlas",
+  "license": "Etalab Open Licence 2.0",
+  "source_repo": "Lucas-Speciale/trade-atlas",
+  "source_commit": "d63f2c7ba9e3639d9904da7f490bc69e96468188",
+  "hs4": "3818",
+  "files": [
+    {
+      "path": "public/data/trade/hs4/years/2020/38.json",
+      "blob_sha": "3b155e4840a5d3e721b771fe08de2b1ab0339034"
+    },
+    {
+      "path": "public/data/trade/routes/2020/38.json",
+      "blob_sha": "9514fb9f29f9836d156eeb9606ac21e76cf7a4bf"
+    },
+    {
+      "path": "public/data/trade/hs4/years/2021/38.json",
+      "blob_sha": "dac3539be2e4b068aab348ee11d75348aeae496d"
+    },
+    {
+      "path": "public/data/trade/routes/2021/38.json",
+      "blob_sha": "276f1e64ab35e2561f44fc67e1064a2441d524d3"
+    },
+    {
+      "path": "public/data/trade/hs4/years/2022/38.json",
+      "blob_sha": "e2322938bcbeff4ac2e9eb8ffe95b92c16475504"
+    },
+    {
+      "path": "public/data/trade/routes/2022/38.json",
+      "blob_sha": "ce5ab7b0e0f28e7b1fc9de1699e048bbdb9705de"
+    },
+    {
+      "path": "public/data/trade/hs4/years/2023/38.json",
+      "blob_sha": "e2e9848eaf9d9d86a0578d9efb0b5d436c5cb8b3"
+    },
+    {
+      "path": "public/data/trade/routes/2023/38.json",
+      "blob_sha": "00d044a29a2242e386037264bdf4def7f999d4eb"
+    },
+    {
+      "path": "public/data/trade/hs4/years/2024/38.json",
+      "blob_sha": "6538b17dd3b24be98939d5c66fa9f6f3ed3dbf9c"
+    },
+    {
+      "path": "public/data/trade/routes/2024/38.json",
+      "blob_sha": "367fe266a4b3219a66e15464d3a2889e3ab663cd"
+    }
+  ]
+}
