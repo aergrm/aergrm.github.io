@@ -1,0 +1,17 @@
+country,importer,observed_directed_links,restricted_import_share_of_global_basket,restricted_top_supplier,restricted_hhi
+Netherlands,nld,15,0.5158380988844229,usa,0.19534135052511575
+Japan,jpn,15,0.4298217871763489,usa,0.17077156295098816
+South Korea,kor,15,0.6377071106201466,chn,0.2554825016037289
+Singapore,sgp,15,0.4723861942750445,mys,0.25362730636766173
+Malaysia,mys,14,,,
+India,ind,15,0.713246694245919,chn,0.5011811420422374
+Vietnam,vnm,13,,,
+Israel,isr,14,,,
+Türkiye,tur,15,0.6521734457418943,chn,0.42432092053114684
+United Arab Emirates,are,14,,,
+Saudi Arabia,sau,14,,,
+United Kingdom,gbr,15,0.5629573072504112,usa,0.18418179441832028
+Australia,aus,15,0.6133238088022532,mys,0.19265952481328263
+Canada,can,14,,,
+United States,usa,15,0.6057607734817554,mys,0.17054929638933522
+China,chn,15,0.6595938445007494,kor,0.1951242222863045
