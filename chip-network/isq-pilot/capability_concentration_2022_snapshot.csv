@@ -1,0 +1,44 @@
+technology_id,technology,aggregation_level,reported_total_pct,reported_residual_group_pct,named_country_count,largest_named_provider,largest_named_share_pct,second_named_share_pct,named_provider_ge_10pct,largest_named_ge_90pct,rounding_compatible_total,normalized_named_hhi_component,normalized_grouped_hhi,market_size_year_hint,share_reference_year_verified,snapshot_date
+S1,Design,stage,100,9,5,USA,61,9,1,0,1,0.39549999999999996,0.40359999999999996,2019,,2022-11-07
+S2,Fabrication,stage,100,0,6,TWN,47,27,4,0,1,0.32080000000000003,0.32080000000000003,,,2022-11-07
+S3,"Assembly, testing, and packaging (ATP)",stage,100,5,7,TWN,29,28,4,0,1,0.20470000000000002,0.20720000000000002,2019,,2022-11-07
+N8,Crystal growing furnaces,input_or_process,100,0,1,DEU,100,,1,1,1,1,1,2019,,2022-11-07
+N9,Crystal machining tools,input_or_process,100,0,2,JPN,95,5,1,1,1,0.9049999999999999,0.9049999999999999,2019,,2022-11-07
+N10,Wafer bonding and aligning tools,input_or_process,101,0,3,AUT,83,13,2,0,1,0.694343691794922,0.694343691794922,2019,,2022-11-07
+N11,Wafer handlers,input_or_process,100,0,4,JPN,88,6,1,0,1,0.7806,0.7806,2019,,2022-11-07
+N12,Photomask handlers,input_or_process,100,0,3,USA,81,12,2,0,1,0.6754000000000001,0.6754000000000001,2019,,2022-11-07
+N20,EUV scanners,input_or_process,100,0,1,NLD,100,,1,1,1,1,1,2019,,2022-11-07
+N22,ArF immersion scanners,input_or_process,100,0,2,NLD,91,9,1,1,1,0.8362,0.8362,2019,,2022-11-07
+N21,ArF scanners,input_or_process,100,0,2,NLD,57,43,2,0,1,0.5097999999999999,0.5097999999999999,2019,,2022-11-07
+N29,Electron-beam lithography tools,input_or_process,100,0,3,JPN,91,8,1,1,1,0.8346,0.8346,2019,,2022-11-07
+N30,Laser lithography tools,input_or_process,100,0,2,SWE,97,3,1,1,1,0.9418,0.9418,2019,,2022-11-07
+N32,Resist processing tools,input_or_process,100,0,4,JPN,96,2,1,1,1,0.9221999999999999,0.9221999999999999,,,2022-11-07
+N38,Plasma CVD tools,input_or_process,101,0,4,USA,91,5,1,1,1,0.8159004019213804,0.8159004019213804,2019,,2022-11-07
+N40,High-temperature CVD tools,input_or_process,99,0,4,USA,75,20,2,0,1,0.6155494337312519,0.6155494337312519,2019,,2022-11-07
+N39,Low-pressure CVD tools,input_or_process,100,0,3,USA,59,31,3,0,1,0.4542,0.4542,2019,,2022-11-07
+N41,Atomic layer deposition tools,input_or_process,100,0,6,JPN,38,36,3,0,1,0.308,0.308,2019,,2022-11-07
+N42,Physical vapor deposition tools,input_or_process,101,0,4,USA,92,7,1,1,1,0.8347220860699931,0.8347220860699931,2019,,2022-11-07
+N43,Rapid thermal processing tools,input_or_process,100,0,3,USA,90,7,1,1,1,0.8158000000000001,0.8158000000000001,2019,,2022-11-07
+N45,Electrochemical coating tools,input_or_process,101,0,2,USA,100,1,1,1,1,0.9803940790118615,0.9803940790118615,2019,,2022-11-07
+N44,Tube-based diffusion and deposition tools,input_or_process,101,0,5,JPN,84,8,1,0,1,0.7014018233506518,0.7014018233506518,2019,,2022-11-07
+N50,Conductor etching tools,input_or_process,101,0,3,USA,84,16,2,0,1,0.7168905009312811,0.7168905009312811,2019,,2022-11-07
+N51,Dielectric etching tools,input_or_process,101,0,4,JPN,60,36,2,0,1,0.4812273306538574,0.4812273306538574,2019,,2022-11-07
+N49,Wet etching and cleaning tools,input_or_process,101,0,8,JPN,72,16,2,0,1,0.5380845015194586,0.5380845015194586,2019,,2022-11-07
+N62,Photomask inspection and repair tools,input_or_process,100,0,4,USA,58,23,3,0,1,0.42179999999999995,0.42179999999999995,2019,,2022-11-07
+N63,Wafer level packaging inspection tools,input_or_process,100,0,6,USA,56,33,2,0,1,0.42640000000000006,0.42640000000000006,2019,,2022-11-07
+N64,Process monitoring equipment,input_or_process,100,0,2,USA,90,10,2,1,1,0.8200000000000001,0.8200000000000001,2019,,2022-11-07
+N70,Assembly inspection tools,input_or_process,101,0,8,USA,39,23,4,0,1,0.24576021958631508,0.2457602195863151,2019,,2022-11-07
+N71,Dicing tools,input_or_process,104,0,10,JPN,85,9,1,0,1,0.6767751479289941,0.6767751479289941,2019,,2022-11-07
+N73,Die attaching tools,input_or_process,103,0,10,CHN,35,31,3,0,1,0.2721274389669148,0.2721274389669148,2019,,2022-11-07
+N74,Wire bonding tools,input_or_process,100,0,6,SGP,59,21,3,0,1,0.40879999999999994,0.40879999999999994,2019,,2022-11-07
+N75,Advanced interconnect tools,input_or_process,99,0,6,KOR,45,33,3,0,1,0.33251709009284763,0.33251709009284763,2019,,2022-11-07
+N76,Packaging tools,input_or_process,101,0,9,JPN,38,21,4,0,1,0.2412508577590432,0.24125085775904323,2019,,2022-11-07
+N77,Integrated assembly tools,input_or_process,100,0,2,CHN,98,2,1,1,1,0.9607999999999999,0.9607999999999999,2019,,2022-11-07
+N81,Burn-in test equipment,input_or_process,100,0,5,KOR,50,28,3,0,1,0.34780000000000005,0.34780000000000005,2019,,2022-11-07
+N83,Handlers and probes,input_or_process,102,0,9,JPN,43,23,3,0,1,0.2608612072279892,0.2608612072279892,2019,,2022-11-07
+N82,Linear and discrete testing tools,input_or_process,101,0,7,USA,36,27,3,0,1,0.2671306734633859,0.267130673463386,2019,,2022-11-07
+N80,SoC test equipment,input_or_process,100,0,4,JPN,57,41,2,0,1,0.4931999999999999,0.4931999999999999,2019,,2022-11-07
+N84,Electronic design automation software,input_or_process,102,0,5,USA,96,3,1,1,1,0.886966551326413,0.886966551326413,2019,,2022-11-07
+N85,Core intellectual property,input_or_process,100,2,4,USA,52,43,2,0,1,0.45580000000000004,0.45620000000000005,2019,,2022-11-07
+N26,Wafer,input_or_process,100,0,5,JPN,56,16,4,0,1,0.37040000000000006,0.37040000000000006,,,2022-11-07
+N33,Advanced photomasks,input_or_process,100,0,3,JPN,53,40,2,0,1,0.4458000000000001,0.4458000000000001,,,2022-11-07
