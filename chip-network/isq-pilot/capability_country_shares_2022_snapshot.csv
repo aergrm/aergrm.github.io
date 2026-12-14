@@ -1,0 +1,200 @@
+technology_id,technology,provider_code,original_provider_code,provider_kind,reported_share_pct,market_size_year_hint,share_reference_year_verified,snapshot_date,source_node_id
+S1,Design,USA,USA,named_country,61,2019,,2022-11-07,S1
+S1,Design,KOR,KOR,named_country,6,2019,,2022-11-07,S1
+S1,Design,Various,Various,residual_group,9,2019,,2022-11-07,S1
+S1,Design,JPN,JPN,named_country,6,2019,,2022-11-07,S1
+S1,Design,TWN,TWN,named_country,9,2019,,2022-11-07,S1
+S1,Design,CHN,CHN,named_country,9,2019,,2022-11-07,S1
+S2,Fabrication,USA,USA,named_country,27,,,2022-11-07,S2
+S2,Fabrication,TWN,TWN,named_country,47,,,2022-11-07,S2
+S2,Fabrication,KOR,KOR,named_country,11,,,2022-11-07,S2
+S2,Fabrication,JPN,JPN,named_country,1,,,2022-11-07,S2
+S2,Fabrication,CHN,CHN,named_country,12,,,2022-11-07,S2
+S2,Fabrication,ITA,ITA,named_country,2,,,2022-11-07,S2
+S3,"Assembly, testing, and packaging (ATP)",TWN,TWN,named_country,29,2019,,2022-11-07,S3
+S3,"Assembly, testing, and packaging (ATP)",USA,USA,named_country,28,2019,,2022-11-07,S3
+S3,"Assembly, testing, and packaging (ATP)",CHN,CHN,named_country,14,2019,,2022-11-07,S3
+S3,"Assembly, testing, and packaging (ATP)",KOR,KOR,named_country,13,2019,,2022-11-07,S3
+S3,"Assembly, testing, and packaging (ATP)",JPN,JPN,named_country,7,2019,,2022-11-07,S3
+S3,"Assembly, testing, and packaging (ATP)",Various,Various,residual_group,5,2019,,2022-11-07,S3
+S3,"Assembly, testing, and packaging (ATP)",MYS,MAL,named_country,2,2019,,2022-11-07,S3
+S3,"Assembly, testing, and packaging (ATP)",SGP,SGP,named_country,2,2019,,2022-11-07,S3
+N8,Crystal growing furnaces,DEU,DEU,named_country,100,2019,,2022-11-07,N8
+N9,Crystal machining tools,JPN,JPN,named_country,95,2019,,2022-11-07,N9
+N9,Crystal machining tools,CHE,CHE,named_country,5,2019,,2022-11-07,N9
+N10,Wafer bonding and aligning tools,USA,USA,named_country,5,2019,,2022-11-07,N10
+N10,Wafer bonding and aligning tools,AUT,AUT,named_country,83,2019,,2022-11-07,N10
+N10,Wafer bonding and aligning tools,DEU,DEU,named_country,13,2019,,2022-11-07,N10
+N11,Wafer handlers,JPN,JPN,named_country,88,2019,,2022-11-07,N11
+N11,Wafer handlers,USA,USA,named_country,6,2019,,2022-11-07,N11
+N11,Wafer handlers,KOR,KOR,named_country,5,2019,,2022-11-07,N11
+N11,Wafer handlers,TWN,TWN,named_country,1,2019,,2022-11-07,N11
+N12,Photomask handlers,JPN,JPN,named_country,12,2019,,2022-11-07,N12
+N12,Photomask handlers,USA,USA,named_country,81,2019,,2022-11-07,N12
+N12,Photomask handlers,TWN,TWN,named_country,7,2019,,2022-11-07,N12
+N20,EUV scanners,NLD,NLD,named_country,100,2019,,2022-11-07,N20
+N22,ArF immersion scanners,NLD,NLD,named_country,91,2019,,2022-11-07,N22
+N22,ArF immersion scanners,JPN,JPN,named_country,9,2019,,2022-11-07,N22
+N21,ArF scanners,NLD,NLD,named_country,57,2019,,2022-11-07,N21
+N21,ArF scanners,JPN,JPN,named_country,43,2019,,2022-11-07,N21
+N29,Electron-beam lithography tools,JPN,JPN,named_country,91,2019,,2022-11-07,N29
+N29,Electron-beam lithography tools,USA,USA,named_country,8,2019,,2022-11-07,N29
+N29,Electron-beam lithography tools,DEU,DEU,named_country,1,2019,,2022-11-07,N29
+N30,Laser lithography tools,SWE,SWE,named_country,97,2019,,2022-11-07,N30
+N30,Laser lithography tools,DEU,DEU,named_country,3,2019,,2022-11-07,N30
+N32,Resist processing tools,JPN,JPN,named_country,96,,,2022-11-07,N32
+N32,Resist processing tools,DEU,DEU,named_country,2,,,2022-11-07,N32
+N32,Resist processing tools,CHN,CHN,named_country,1,,,2022-11-07,N32
+N32,Resist processing tools,KOR,KOR,named_country,1,,,2022-11-07,N32
+N38,Plasma CVD tools,USA,USA,named_country,91,2019,,2022-11-07,N38
+N38,Plasma CVD tools,NLD,NLD,named_country,4,2019,,2022-11-07,N38
+N38,Plasma CVD tools,KOR,KOR,named_country,5,2019,,2022-11-07,N38
+N38,Plasma CVD tools,CHN,CHN,named_country,1,2019,,2022-11-07,N38
+N40,High-temperature CVD tools,USA,USA,named_country,75,2019,,2022-11-07,N40
+N40,High-temperature CVD tools,JPN,JPN,named_country,2,2019,,2022-11-07,N40
+N40,High-temperature CVD tools,NLD,NLD,named_country,20,2019,,2022-11-07,N40
+N40,High-temperature CVD tools,GBR,GBR,named_country,2,2019,,2022-11-07,N40
+N39,Low-pressure CVD tools,USA,USA,named_country,59,2019,,2022-11-07,N39
+N39,Low-pressure CVD tools,JPN,JPN,named_country,31,2019,,2022-11-07,N39
+N39,Low-pressure CVD tools,KOR,KOR,named_country,10,2019,,2022-11-07,N39
+N41,Atomic layer deposition tools,USA,USA,named_country,17,2019,,2022-11-07,N41
+N41,Atomic layer deposition tools,JPN,JPN,named_country,38,2019,,2022-11-07,N41
+N41,Atomic layer deposition tools,NLD,NLD,named_country,36,2019,,2022-11-07,N41
+N41,Atomic layer deposition tools,KOR,KOR,named_country,7,2019,,2022-11-07,N41
+N41,Atomic layer deposition tools,CHN,CHN,named_country,1,2019,,2022-11-07,N41
+N41,Atomic layer deposition tools,GBR,GBR,named_country,1,2019,,2022-11-07,N41
+N42,Physical vapor deposition tools,USA,USA,named_country,92,2019,,2022-11-07,N42
+N42,Physical vapor deposition tools,JPN,JPN,named_country,7,2019,,2022-11-07,N42
+N42,Physical vapor deposition tools,CHN,CHN,named_country,1,2019,,2022-11-07,N42
+N42,Physical vapor deposition tools,CHE,CHE,named_country,1,2019,,2022-11-07,N42
+N43,Rapid thermal processing tools,USA,USA,named_country,90,2019,,2022-11-07,N43
+N43,Rapid thermal processing tools,JPN,JPN,named_country,7,2019,,2022-11-07,N43
+N43,Rapid thermal processing tools,KOR,KOR,named_country,3,2019,,2022-11-07,N43
+N45,Electrochemical coating tools,USA,USA,named_country,100,2019,,2022-11-07,N45
+N45,Electrochemical coating tools,TWN,TWN,named_country,1,2019,,2022-11-07,N45
+N44,Tube-based diffusion and deposition tools,USA,USA,named_country,1,2019,,2022-11-07,N44
+N44,Tube-based diffusion and deposition tools,JPN,JPN,named_country,84,2019,,2022-11-07,N44
+N44,Tube-based diffusion and deposition tools,NLD,NLD,named_country,8,2019,,2022-11-07,N44
+N44,Tube-based diffusion and deposition tools,KOR,KOR,named_country,5,2019,,2022-11-07,N44
+N44,Tube-based diffusion and deposition tools,CHN,CHN,named_country,3,2019,,2022-11-07,N44
+N50,Conductor etching tools,USA,USA,named_country,84,2019,,2022-11-07,N50
+N50,Conductor etching tools,JPN,JPN,named_country,16,2019,,2022-11-07,N50
+N50,Conductor etching tools,KOR,KOR,named_country,1,2019,,2022-11-07,N50
+N51,Dielectric etching tools,USA,USA,named_country,36,2019,,2022-11-07,N51
+N51,Dielectric etching tools,JPN,JPN,named_country,60,2019,,2022-11-07,N51
+N51,Dielectric etching tools,KOR,KOR,named_country,2,2019,,2022-11-07,N51
+N51,Dielectric etching tools,CHN,CHN,named_country,3,2019,,2022-11-07,N51
+N49,Wet etching and cleaning tools,USA,USA,named_country,16,2019,,2022-11-07,N49
+N49,Wet etching and cleaning tools,JPN,JPN,named_country,72,2019,,2022-11-07,N49
+N49,Wet etching and cleaning tools,KOR,KOR,named_country,6,2019,,2022-11-07,N49
+N49,Wet etching and cleaning tools,CHN,CHN,named_country,3,2019,,2022-11-07,N49
+N49,Wet etching and cleaning tools,DEU,DEU,named_country,1,2019,,2022-11-07,N49
+N49,Wet etching and cleaning tools,TWN,TWN,named_country,1,2019,,2022-11-07,N49
+N49,Wet etching and cleaning tools,GBR,GBR,named_country,1,2019,,2022-11-07,N49
+N49,Wet etching and cleaning tools,AUT,AUT,named_country,1,2019,,2022-11-07,N49
+N62,Photomask inspection and repair tools,USA,USA,named_country,58,2019,,2022-11-07,N62
+N62,Photomask inspection and repair tools,JPN,JPN,named_country,23,2019,,2022-11-07,N62
+N62,Photomask inspection and repair tools,DEU,DEU,named_country,18,2019,,2022-11-07,N62
+N62,Photomask inspection and repair tools,BLR,BLR,named_country,1,2019,,2022-11-07,N62
+N63,Wafer level packaging inspection tools,USA,USA,named_country,56,2019,,2022-11-07,N63
+N63,Wafer level packaging inspection tools,JPN,JPN,named_country,2,2019,,2022-11-07,N63
+N63,Wafer level packaging inspection tools,ISR,ISR,named_country,33,2019,,2022-11-07,N63
+N63,Wafer level packaging inspection tools,KOR,KOR,named_country,3,2019,,2022-11-07,N63
+N63,Wafer level packaging inspection tools,FRA,FRA,named_country,5,2019,,2022-11-07,N63
+N63,Wafer level packaging inspection tools,SGP,SGP,named_country,1,2019,,2022-11-07,N63
+N64,Process monitoring equipment,USA,USA,named_country,90,2019,,2022-11-07,N64
+N64,Process monitoring equipment,KOR,KOR,named_country,10,2019,,2022-11-07,N64
+N70,Assembly inspection tools,CHN,CHN,named_country,23,2019,,2022-11-07,N70
+N70,Assembly inspection tools,SGP,SGP,named_country,15,2019,,2022-11-07,N70
+N70,Assembly inspection tools,NLD,NLD,named_country,1,2019,,2022-11-07,N70
+N70,Assembly inspection tools,KOR,KOR,named_country,14,2019,,2022-11-07,N70
+N70,Assembly inspection tools,USA,USA,named_country,39,2019,,2022-11-07,N70
+N70,Assembly inspection tools,DEU,DEU,named_country,3,2019,,2022-11-07,N70
+N70,Assembly inspection tools,TWN,TWN,named_country,5,2019,,2022-11-07,N70
+N70,Assembly inspection tools,MYS,MAL,named_country,1,2019,,2022-11-07,N70
+N71,Dicing tools,JPN,JPN,named_country,85,2019,,2022-11-07,N71
+N71,Dicing tools,CHN,CHN,named_country,9,2019,,2022-11-07,N71
+N71,Dicing tools,SGP,SGP,named_country,1,2019,,2022-11-07,N71
+N71,Dicing tools,KOR,KOR,named_country,2,2019,,2022-11-07,N71
+N71,Dicing tools,USA,USA,named_country,2,2019,,2022-11-07,N71
+N71,Dicing tools,DEU,DEU,named_country,1,2019,,2022-11-07,N71
+N71,Dicing tools,TWN,TWN,named_country,1,2019,,2022-11-07,N71
+N71,Dicing tools,ISR,ISR,named_country,1,2019,,2022-11-07,N71
+N71,Dicing tools,BLR,BLR,named_country,1,2019,,2022-11-07,N71
+N71,Dicing tools,CHE,CHE,named_country,1,2019,,2022-11-07,N71
+N73,Die attaching tools,JPN,JPN,named_country,26,2019,,2022-11-07,N73
+N73,Die attaching tools,CHN,CHN,named_country,35,2019,,2022-11-07,N73
+N73,Die attaching tools,SGP,SGP,named_country,2,2019,,2022-11-07,N73
+N73,Die attaching tools,NLD,NLD,named_country,31,2019,,2022-11-07,N73
+N73,Die attaching tools,KOR,KOR,named_country,4,2019,,2022-11-07,N73
+N73,Die attaching tools,USA,USA,named_country,1,2019,,2022-11-07,N73
+N73,Die attaching tools,DEU,DEU,named_country,1,2019,,2022-11-07,N73
+N73,Die attaching tools,TWN,TWN,named_country,1,2019,,2022-11-07,N73
+N73,Die attaching tools,BLR,BLR,named_country,1,2019,,2022-11-07,N73
+N73,Die attaching tools,FRA,FRA,named_country,1,2019,,2022-11-07,N73
+N74,Wire bonding tools,JPN,JPN,named_country,8,2019,,2022-11-07,N74
+N74,Wire bonding tools,CHN,CHN,named_country,21,2019,,2022-11-07,N74
+N74,Wire bonding tools,SGP,SGP,named_country,59,2019,,2022-11-07,N74
+N74,Wire bonding tools,USA,USA,named_country,1,2019,,2022-11-07,N74
+N74,Wire bonding tools,DEU,DEU,named_country,10,2019,,2022-11-07,N74
+N74,Wire bonding tools,BLR,BLR,named_country,1,2019,,2022-11-07,N74
+N75,Advanced interconnect tools,JPN,JPN,named_country,10,2019,,2022-11-07,N75
+N75,Advanced interconnect tools,CHN,CHN,named_country,33,2019,,2022-11-07,N75
+N75,Advanced interconnect tools,KOR,KOR,named_country,45,2019,,2022-11-07,N75
+N75,Advanced interconnect tools,USA,USA,named_country,2,2019,,2022-11-07,N75
+N75,Advanced interconnect tools,DEU,DEU,named_country,5,2019,,2022-11-07,N75
+N75,Advanced interconnect tools,TWN,TWN,named_country,4,2019,,2022-11-07,N75
+N76,Packaging tools,JPN,JPN,named_country,38,2019,,2022-11-07,N76
+N76,Packaging tools,CHN,CHN,named_country,19,2019,,2022-11-07,N76
+N76,Packaging tools,SGP,SGP,named_country,2,2019,,2022-11-07,N76
+N76,Packaging tools,NLD,NLD,named_country,14,2019,,2022-11-07,N76
+N76,Packaging tools,KOR,KOR,named_country,21,2019,,2022-11-07,N76
+N76,Packaging tools,USA,USA,named_country,3,2019,,2022-11-07,N76
+N76,Packaging tools,DEU,DEU,named_country,1,2019,,2022-11-07,N76
+N76,Packaging tools,TWN,TWN,named_country,2,2019,,2022-11-07,N76
+N76,Packaging tools,MYS,MAL,named_country,1,2019,,2022-11-07,N76
+N77,Integrated assembly tools,CHN,CHN,named_country,98,2019,,2022-11-07,N77
+N77,Integrated assembly tools,DEU,DEU,named_country,2,2019,,2022-11-07,N77
+N81,Burn-in test equipment,JPN,JPN,named_country,11,2019,,2022-11-07,N81
+N81,Burn-in test equipment,USA,USA,named_country,28,2019,,2022-11-07,N81
+N81,Burn-in test equipment,KOR,KOR,named_country,50,2019,,2022-11-07,N81
+N81,Burn-in test equipment,TWN,TWN,named_country,3,2019,,2022-11-07,N81
+N81,Burn-in test equipment,ITA,ITA,named_country,8,2019,,2022-11-07,N81
+N83,Handlers and probes,JPN,JPN,named_country,43,2019,,2022-11-07,N83
+N83,Handlers and probes,USA,USA,named_country,23,2019,,2022-11-07,N83
+N83,Handlers and probes,KOR,KOR,named_country,14,2019,,2022-11-07,N83
+N83,Handlers and probes,TWN,TWN,named_country,9,2019,,2022-11-07,N83
+N83,Handlers and probes,MYS,MAL,named_country,7,2019,,2022-11-07,N83
+N83,Handlers and probes,CHN,CHN,named_country,2,2019,,2022-11-07,N83
+N83,Handlers and probes,ITA,ITA,named_country,1,2019,,2022-11-07,N83
+N83,Handlers and probes,SGP,SGP,named_country,2,2019,,2022-11-07,N83
+N83,Handlers and probes,DEU,DEU,named_country,1,2019,,2022-11-07,N83
+N82,Linear and discrete testing tools,JPN,JPN,named_country,25,2019,,2022-11-07,N82
+N82,Linear and discrete testing tools,USA,USA,named_country,36,2019,,2022-11-07,N82
+N82,Linear and discrete testing tools,KOR,KOR,named_country,3,2019,,2022-11-07,N82
+N82,Linear and discrete testing tools,MYS,MAL,named_country,8,2019,,2022-11-07,N82
+N82,Linear and discrete testing tools,CHN,CHN,named_country,27,2019,,2022-11-07,N82
+N82,Linear and discrete testing tools,GBR,GBR,named_country,1,2019,,2022-11-07,N82
+N82,Linear and discrete testing tools,CZE,CZE,named_country,1,2019,,2022-11-07,N82
+N80,SoC test equipment,JPN,JPN,named_country,57,2019,,2022-11-07,N80
+N80,SoC test equipment,USA,USA,named_country,41,2019,,2022-11-07,N80
+N80,SoC test equipment,TWN,TWN,named_country,1,2019,,2022-11-07,N80
+N80,SoC test equipment,ITA,ITA,named_country,1,2019,,2022-11-07,N80
+N84,Electronic design automation software,USA,USA,named_country,96,2019,,2022-11-07,N84
+N84,Electronic design automation software,GBR,GBR,named_country,1,2019,,2022-11-07,N84
+N84,Electronic design automation software,JPN,JPN,named_country,3,2019,,2022-11-07,N84
+N84,Electronic design automation software,ISR,ISR,named_country,1,2019,,2022-11-07,N84
+N84,Electronic design automation software,CHN,CHN,named_country,1,2019,,2022-11-07,N84
+N85,Core intellectual property,USA,USA,named_country,52,2019,,2022-11-07,N85
+N85,Core intellectual property,GBR,GBR,named_country,43,2019,,2022-11-07,N85
+N85,Core intellectual property,CHN,CHN,named_country,2,2019,,2022-11-07,N85
+N85,Core intellectual property,TWN,TWN,named_country,1,2019,,2022-11-07,N85
+N85,Core intellectual property,Various,Various,residual_group,2,2019,,2022-11-07,N85
+N26,Wafer,JPN,JPN,named_country,56,,,2022-11-07,N26
+N26,Wafer,TWN,TWN,named_country,16,,,2022-11-07,N26
+N26,Wafer,DEU,DEU,named_country,14,,,2022-11-07,N26
+N26,Wafer,KOR,KOR,named_country,10,,,2022-11-07,N26
+N26,Wafer,CHN,CHN,named_country,4,,,2022-11-07,N26
+N33,Advanced photomasks,JPN,JPN,named_country,53,,,2022-11-07,N33
+N33,Advanced photomasks,USA,USA,named_country,40,,,2022-11-07,N33
+N33,Advanced photomasks,TWN,TWN,named_country,7,,,2022-11-07,N33
